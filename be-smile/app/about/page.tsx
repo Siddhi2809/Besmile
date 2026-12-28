@@ -494,7 +494,7 @@ export default function AboutPage() {
               {/* Stat 3: 10+ */}
               <div className="flex flex-col items-center text-center pt-2 md:pt-0">
                 <span className="text-2xl sm:text-3xl font-extrabold text-[#102A5C] leading-none mb-1">
-                  10+
+                  13+
                 </span>
                 <span className="text-xs font-medium text-slate-600">
                   Years of Experience

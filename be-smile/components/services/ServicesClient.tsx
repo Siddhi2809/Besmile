@@ -37,7 +37,7 @@ const CARE_STEPS = [
   },
   {
     step: "03",
-    title: "Engaging 1-on-1 Therapy",
+    title: "Engzzaging 1-on-1 Therapy",
     description: "Joyful play-based intervention in state-of-the-art sensory, speech, and physical rehabilitation gyms.",
     accent: "#FFAA18",
     bg: "bg-[#FFF6E5]",

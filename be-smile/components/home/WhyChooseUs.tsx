@@ -186,11 +186,11 @@ export default function WhyChooseUs() {
       </div>
 
       {/* 2. BOTTOM SECTION: Stats Bar (Directly Attached with No White Gap) */}
-      <div className="w-full relative bg-[#EBF8FA] py-7 sm:py-8 md:py-9 px-4 sm:px-8 md:px-12 lg:px-16 xl:px-20 overflow-hidden border-t border-[#10B9C3]/20">
-        <div className="w-full max-w-[1600px] mx-auto grid grid-cols-2 md:grid-cols-4 gap-6 sm:gap-8 items-center justify-items-center sm:justify-items-start lg:justify-items-center">
-          {/* Stat 1: 500+ Children Supported */}
-          <div className="flex items-center justify-center sm:justify-start gap-3.5">
-            <svg className="w-10 h-10 sm:w-11 sm:h-11 shrink-0" viewBox="0 0 48 48" fill="none">
+      <div className="w-full relative bg-[#EBF8FA] py-7 sm:py-8 md:py-9 px-4 sm:px-6 md:px-8 lg:px-12 xl:px-16 overflow-hidden border-t border-[#10B9C3]/20">
+        <div className="w-full max-w-[1600px] mx-auto grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-5 sm:gap-6 lg:gap-8 items-center justify-items-center sm:justify-items-start lg:justify-items-center">
+          {/* Stat 1: 500+ Children */}
+          <div className="flex items-center justify-center sm:justify-start gap-3 w-full">
+            <svg className="w-9 h-9 sm:w-10 sm:h-10 shrink-0" viewBox="0 0 48 48" fill="none">
               <circle cx="14" cy="18" r="5" fill="#10B9C3" fillOpacity="0.85" />
               <path d="M7 36C7 31 10 27 14 27C18 27 21 31 21 36H7Z" fill="#10B9C3" fillOpacity="0.85" />
               <circle cx="34" cy="18" r="5" fill="#63C32D" fillOpacity="0.85" />
@@ -199,18 +199,18 @@ export default function WhyChooseUs() {
               <path d="M15 36C15 29 19 25 24 25C29 25 33 29 33 36H15Z" fill="#00A3E0" />
             </svg>
             <div className="flex flex-col text-left">
-              <span className="text-2xl sm:text-3xl font-extrabold text-[#102A5C] leading-none mb-1">
+              <span className="text-xl sm:text-2xl lg:text-3xl font-extrabold text-[#102A5C] leading-none mb-1">
                 500+
               </span>
-              <span className="text-xs sm:text-[13px] font-medium text-slate-600">
+              <span className="text-[11px] sm:text-xs font-semibold text-slate-700">
                 Children Supported
               </span>
             </div>
           </div>
 
-          {/* Stat 2: 15+ Therapy Programs */}
-          <div className="flex items-center justify-center sm:justify-start gap-3.5">
-            <svg className="w-10 h-10 sm:w-11 sm:h-11 shrink-0" viewBox="0 0 48 48" fill="none">
+          {/* Stat 2: 12 Therapy Programs */}
+          <div className="flex items-center justify-center sm:justify-start gap-3 w-full">
+            <svg className="w-9 h-9 sm:w-10 sm:h-10 shrink-0" viewBox="0 0 48 48" fill="none">
               <defs>
                 <linearGradient id="whyStarGrad" x1="24" y1="4" x2="24" y2="44" gradientUnits="userSpaceOnUse">
                   <stop stopColor="#FFD43F" />
@@ -223,18 +223,18 @@ export default function WhyChooseUs() {
               />
             </svg>
             <div className="flex flex-col text-left">
-              <span className="text-2xl sm:text-3xl font-extrabold text-[#102A5C] leading-none mb-1">
-                15+
+              <span className="text-xl sm:text-2xl lg:text-3xl font-extrabold text-[#102A5C] leading-none mb-1">
+                12
               </span>
-              <span className="text-xs sm:text-[13px] font-medium text-slate-600">
+              <span className="text-[11px] sm:text-xs font-semibold text-slate-700">
                 Therapy Programs
               </span>
             </div>
           </div>
 
-          {/* Stat 3: 10+ Years of Experience */}
-          <div className="flex items-center justify-center sm:justify-start gap-3.5">
-            <svg className="w-10 h-10 sm:w-11 sm:h-11 shrink-0" viewBox="0 0 48 48" fill="none">
+          {/* Stat 3: 13+ Years Experience */}
+          <div className="flex items-center justify-center sm:justify-start gap-3 w-full">
+            <svg className="w-9 h-9 sm:w-10 sm:h-10 shrink-0" viewBox="0 0 48 48" fill="none">
               <defs>
                 <linearGradient id="whyTrophyGrad" x1="24" y1="6" x2="24" y2="42" gradientUnits="userSpaceOnUse">
                   <stop stopColor="#FFD700" />
@@ -248,36 +248,45 @@ export default function WhyChooseUs() {
               <path d="M15 37H33C34.1 37 35 37.9 35 39V41H13V39C13 37.9 13.9 37 15 37Z" fill="url(#whyTrophyGrad)" />
             </svg>
             <div className="flex flex-col text-left">
-              <span className="text-2xl sm:text-3xl font-extrabold text-[#102A5C] leading-none mb-1">
-                10+
+              <span className="text-xl sm:text-2xl lg:text-3xl font-extrabold text-[#102A5C] leading-none mb-1">
+                13+
               </span>
-              <span className="text-xs sm:text-[13px] font-medium text-slate-600">
-                Years of Experience
+              <span className="text-[11px] sm:text-xs font-semibold text-slate-700">
+                Years Experience
               </span>
             </div>
           </div>
 
-          {/* Stat 4: Happy Families */}
-          <div className="flex items-center justify-center sm:justify-start gap-3.5">
-            <svg className="w-10 h-10 sm:w-11 sm:h-11 shrink-0" viewBox="0 0 48 48" fill="none">
-              <defs>
-                <linearGradient id="whyHeartGrad" x1="12" y1="6" x2="36" y2="42" gradientUnits="userSpaceOnUse">
-                  <stop stopColor="#FF6B7A" />
-                  <stop offset="1" stopColor="#E63946" />
-                </linearGradient>
-              </defs>
-              <path
-                d="M24 40C24 40 6 28.5 6 16.5C6 10 11.2 5 17.5 5C21.2 5 23.5 7.2 24 8.5C24.5 7.2 26.8 5 30.5 5C36.8 5 42 10 42 16.5C42 28.5 24 40 24 40Z"
-                fill="url(#whyHeartGrad)"
-              />
-              <ellipse cx="15" cy="13" rx="4" ry="2" fill="white" fillOpacity="0.4" transform="rotate(-30 15 13)" />
+          {/* Stat 4: Session Duration 30m, 45m, 1hr */}
+          <div className="flex items-center justify-center sm:justify-start gap-3 w-full">
+            <svg className="w-9 h-9 sm:w-10 sm:h-10 shrink-0" viewBox="0 0 48 48" fill="none">
+              <circle cx="24" cy="24" r="18" fill="#7A43D8" fillOpacity="0.15" stroke="#7A43D8" strokeWidth="3" />
+              <path d="M24 14V24L31 28" stroke="#7A43D8" strokeWidth="3.2" strokeLinecap="round" strokeLinejoin="round" />
             </svg>
             <div className="flex flex-col text-left">
-              <span className="text-2xl sm:text-3xl font-extrabold text-[#102A5C] leading-none mb-1">
-                Happy
+              <span className="text-base sm:text-lg lg:text-xl font-extrabold text-[#102A5C] leading-tight mb-0.5">
+                30m / 45m / 1hr
               </span>
-              <span className="text-xs sm:text-[13px] font-medium text-slate-600">
-                Families
+              <span className="text-[11px] sm:text-xs font-semibold text-slate-700">
+                Session Duration
+              </span>
+            </div>
+          </div>
+
+          {/* Stat 5: Children Age 2 yr to 15 yr */}
+          <div className="col-span-2 sm:col-span-1 flex items-center justify-center sm:justify-start gap-3 w-full">
+            <svg className="w-9 h-9 sm:w-10 sm:h-10 shrink-0" viewBox="0 0 48 48" fill="none">
+              <circle cx="20" cy="18" r="6" fill="#10B9C3" />
+              <path d="M10 38C10 32 14.5 28 20 28C25.5 28 30 32 30 38H10Z" fill="#10B9C3" />
+              <circle cx="33" cy="20" r="4.5" fill="#FFAA18" />
+              <path d="M26 38C26 33.5 29.5 30 33.5 30C37.5 30 41 33.5 41 38H26Z" fill="#FFAA18" />
+            </svg>
+            <div className="flex flex-col text-left">
+              <span className="text-xl sm:text-2xl lg:text-3xl font-extrabold text-[#102A5C] leading-none mb-1">
+                2 – 15 Yrs
+              </span>
+              <span className="text-[11px] sm:text-xs font-semibold text-slate-700">
+                Children Age Group
               </span>
             </div>
           </div>

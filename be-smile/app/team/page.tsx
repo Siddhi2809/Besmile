@@ -3,6 +3,7 @@ import Image from "next/image";
 import { Users, Award, Sparkles, CheckCircle2, CalendarCheck } from "lucide-react";
 import Button from "@/components/ui/Button";
 import { TEAM_MEMBERS } from "@/lib/constants";
+import { WhatsAppIcon, getWhatsAppBookingUrl } from "@/components/ui/WhatsAppIcon";
 
 export const metadata = {
   title: "Our Clinical Team | Be Smile Child Development Centre",
@@ -84,11 +85,13 @@ export default function TeamPage() {
                   </div>
 
                   <Button
-                    variant="orange"
+                    variant="whatsapp"
                     size="sm"
-                    href="/contact#book-assessment"
-                    className="w-full sm:w-auto text-center justify-center text-xs sm:text-sm px-4 py-2.5"
-                    rightIcon={<CalendarCheck className="w-3.5 h-3.5 ml-1" />}
+                    href={getWhatsAppBookingUrl(`Consultation with ${member.name}`)}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="w-full sm:w-auto text-center justify-center text-xs sm:text-sm px-4 py-2.5 font-bold"
+                    leftIcon={<WhatsAppIcon className="w-3.5 h-3.5 fill-white mr-1" />}
                   >
                     Consult With {member.name.split(" ")[0]}
                   </Button>

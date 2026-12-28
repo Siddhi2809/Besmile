@@ -53,7 +53,7 @@ export default function CenterGallery() {
                   alt={item.title}
                   fill
                   sizes="(max-width: 640px) 50vw, (max-width: 1024px) 50vw, 25vw"
-                  className="object-cover object-center group-hover:scale-108 transition-transform duration-700"
+                  className={`object-cover ${item.objectPosition ?? "object-center"} group-hover:scale-108 transition-transform duration-700`}
                 />
 
                 {/* Tag Badge */}

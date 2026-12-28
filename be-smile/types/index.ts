@@ -43,6 +43,7 @@ export interface GalleryItem {
   category: string;
   image: string;
   description: string;
+  objectPosition?: string;
 }
 
 export interface TestimonialItem {

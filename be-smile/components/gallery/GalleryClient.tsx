@@ -18,16 +18,15 @@ export type CategoryType =
   | "Our Centre"
   | "Therapy Sessions"
   | "Activities"
-  | "Events"
-  | "Team"
-  | "Facilities";
+  | "Events";
 
 export interface GalleryPhoto {
   id: string;
   title: string;
   subtitle: string;
-  category: "Our Centre" | "Therapy Sessions" | "Activities" | "Events" | "Team" | "Facilities";
+  category: "Our Centre" | "Therapy Sessions" | "Activities" | "Events";
   image: string;
+  objectPosition?: string;
 }
 
 const CATEGORIES: CategoryType[] = [
@@ -36,122 +35,79 @@ const CATEGORIES: CategoryType[] = [
   "Therapy Sessions",
   "Activities",
   "Events",
-  "Team",
-  "Facilities",
 ];
 
 const GALLERY_PHOTOS: GalleryPhoto[] = [
-  // --- ROW 1 (3 Items: Wide Aspect) ---
   {
-    id: "reception",
-    title: "Reception & Welcome Lounge",
-    subtitle: "Warm, child-friendly check-in area",
+    id: "centre-entrance",
+    title: "Be Smile Centre Entrance",
+    subtitle: "Welcoming entrance to our child development centre",
     category: "Our Centre",
-    image: "/images/gallery/reception.jpg",
+    image: "/images/gallery/centre-entrance.jpeg",
   },
   {
-    id: "therapy-rings",
-    title: "1-on-1 Cognitive Therapy",
-    subtitle: "Joyful milestone development",
+    id: "wooden-block-tower",
+    title: "Wooden Block Tower Challenge",
+    subtitle: "Building focus, balance & fine motor control",
+    category: "Activities",
+    image: "/images/gallery/wooden-block-tower.jpeg",
+    objectPosition: "object-[center_20%]",
+  },
+  {
+    id: "colorful-block-ring",
+    title: "Creative Block Stacking",
+    subtitle: "Spatial awareness, patience & pride",
+    category: "Activities",
+    image: "/images/gallery/colorful-block-ring.jpeg",
+    objectPosition: "object-[center_35%]",
+  },
+  {
+    id: "climbing-wall-therapy",
+    title: "Indoor Climbing Wall Therapy",
+    subtitle: "Strength, motor planning & confidence",
     category: "Therapy Sessions",
-    image: "/images/gallery/therapy-rings.jpg",
+    image: "/images/gallery/climbing-wall-therapy.jpeg",
+    objectPosition: "object-[center_40%]",
   },
   {
-    id: "sensory-gym-swings",
-    title: "Sensory Integration Gym",
-    subtitle: "Specialized swings & motor mats",
-    category: "Facilities",
-    image: "/images/gallery/sensory-swings.jpg",
-  },
-
-  // --- ROW 2 (4 Items) ---
-  {
-    id: "fine-motor-pegboard",
-    title: "Fine Motor Training",
-    subtitle: "Hand dexterity & coordination",
-    category: "Therapy Sessions",
-    image: "/images/gallery/fine-motor.jpg",
-  },
-  {
-    id: "classroom-learning",
-    title: "Activity & Learning Room",
-    subtitle: "Safe, child-sized group space",
-    category: "Facilities",
-    image: "/images/gallery/classroom.jpg",
-  },
-  {
-    id: "stepping-stones",
-    title: "Balance & Gait Therapy",
-    subtitle: "Step-by-step motor agility",
-    category: "Therapy Sessions",
-    image: "/images/gallery/stepping-stones.jpg",
-  },
-  {
-    id: "events-celebration",
-    title: "Centre Celebrations",
-    subtitle: "Milestone triumphs & festivals",
+    id: "diwali-snack-gathering",
+    title: "Festive Gathering & Sharing",
+    subtitle: "Children & families celebrating together",
     category: "Events",
-    image: "/images/gallery/group-activities.jpg",
-  },
-
-  // --- ROW 3 (4 Items) ---
-  {
-    id: "outdoor-play-lawn",
-    title: "Outdoor Play Space",
-    subtitle: "Fresh air sensory exploration",
-    category: "Facilities",
-    image: "/images/gallery/outdoor-play.jpg",
+    image: "/images/gallery/diwali-snack-gathering.jpeg",
+    objectPosition: "object-[center_55%]",
   },
   {
-    id: "activities-puzzle",
-    title: "Activities",
-    subtitle: "Learning through fun activities",
+    id: "diwali-celebration-group",
+    title: "Diwali Celebration",
+    subtitle: "Joyful festive moments with our children",
+    category: "Events",
+    image: "/images/gallery/diwali-celebration-group.jpeg",
+    objectPosition: "object-[center_55%]",
+  },
+  {
+    id: "diya-drawing-activity",
+    title: "Festive Diya Drawing Activity",
+    subtitle: "Guided creative expression & fine motor play",
     category: "Activities",
-    image: "/images/gallery/play-area.jpg",
+    image: "/images/gallery/diya-drawing-activity.jpeg",
+    objectPosition: "object-[center_35%]",
   },
   {
-    id: "speech-articulation",
-    title: "Speech & Language Room",
-    subtitle: "Phonics & expressive articulation",
-    category: "Therapy Sessions",
-    image: "/images/gallery/speech-therapy.jpg",
+    id: "festive-craft-workshop",
+    title: "Parent-Child Festive Workshop",
+    subtitle: "Creative bonding & sensory play together",
+    category: "Events",
+    image: "/images/gallery/festive-craft-workshop.jpeg",
+    objectPosition: "object-[center_60%]",
   },
   {
-    id: "physio-climbing-gym",
-    title: "Physiotherapy & Mobility",
-    subtitle: "Strengthening core balance",
-    category: "Facilities",
-    image: "/images/gallery/physio-gym.jpg",
-  },
-
-  // --- ROW 4 (4 Items) ---
-  {
-    id: "clinical-specialists-team",
-    title: "Specialist Clinical Team",
-    subtitle: "Certified pediatric therapists",
-    category: "Team",
-    image: "/images/gallery/clinical-team.jpg",
-  },
-  {
-    id: "block-tower-building",
-    title: "Spatial & Block Play",
-    subtitle: "Focus, balance & creativity",
-    category: "Activities",
-    image: "/images/gallery/special-ed-learning.jpg",
-  },
-  {
-    id: "centre-corridor-murals",
-    title: "Centre Hallways & Murals",
-    subtitle: "Cheerful, hygienic environment",
-    category: "Our Centre",
-    image: "/images/gallery/consultation-room.jpg",
-  },
-  {
-    id: "creative-finger-arts",
-    title: "Creative Sensory Arts",
-    subtitle: "Tactile play & artistic expression",
-    category: "Activities",
-    image: "/images/gallery/creative-arts.jpg",
+    id: "handmade-craft-showcase",
+    title: "Handmade Craft Showcase",
+    subtitle: "Celebrating creativity & teamwork together",
+    category: "Events",
+    image: "/images/gallery/handmade-craft-showcase.jpeg",
+    objectPosition: "object-[center_65%]",
   },
 ];
 
@@ -207,8 +163,6 @@ export default function GalleryClient() {
 
   // Render individual gallery photo item
   const renderPhotoCard = (photo: GalleryPhoto, index: number) => {
-    const isSpecialHighlight = photo.id === "activities-puzzle";
-
     return (
       <div
         key={photo.id}
@@ -220,7 +174,7 @@ export default function GalleryClient() {
           alt={photo.title}
           fill
           sizes="(max-width: 640px) 50vw, (max-width: 1024px) 50vw, 33vw"
-          className="object-cover object-center group-hover:scale-106 transition-transform duration-700 ease-out"
+          className={`object-cover ${photo.objectPosition ?? "object-center"} group-hover:scale-106 transition-transform duration-700 ease-out`}
         />
 
         {/* Floating Category Tag for quick glance */}
@@ -228,12 +182,8 @@ export default function GalleryClient() {
           {photo.category}
         </div>
 
-        {/* Hover / Active Overlay */}
-        <div
-          className={`absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-950/35 to-transparent flex flex-col justify-end p-2.5 sm:p-5 transition-opacity duration-300 ${
-            isSpecialHighlight ? "opacity-90" : "opacity-0 group-hover:opacity-100"
-          }`}
-        >
+        {/* Hover Overlay */}
+        <div className="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-950/35 to-transparent flex flex-col justify-end p-2.5 sm:p-5 transition-opacity duration-300 opacity-0 group-hover:opacity-100">
           <div className="flex items-end justify-between gap-2 sm:gap-3">
             <div className="min-w-0">
               <span className="text-[9px] sm:text-[11px] font-bold tracking-wider text-[#00A3E0] uppercase mb-0.5 block truncate">
@@ -352,49 +302,24 @@ export default function GalleryClient() {
       </section>
 
       {/* ======================================================== */}
-      {/* 3. GALLERY MOSAIC GRID (2-Columns on Mobile, 4 on Desktop) */}
+      {/* 3. GALLERY GRID (2-Columns on Mobile, 3 on Tablet/Desktop) */}
       {/* ======================================================== */}
       <section className="pb-12 sm:pb-16 md:pb-20">
         <div className="w-full max-w-[1440px] mx-auto px-4 sm:px-6 md:px-8">
-          {activeCategory === "All" ? (
-            // Exact Mosaic layout with 2-Cols on Mobile
-            <div className="space-y-3 sm:space-y-5 lg:space-y-6">
-              {/* Row 1: 3 Cards (2-Cols on Mobile, 3rd card full-width on mobile) */}
-              <div className="grid grid-cols-2 md:grid-cols-3 gap-3 sm:gap-5 lg:gap-6">
-                {GALLERY_PHOTOS.slice(0, 3).map((photo, i) => (
-                  <div key={photo.id} className={i === 2 ? "col-span-2 md:col-span-1" : ""}>
-                    {renderPhotoCard(photo, i)}
-                  </div>
-                ))}
+          <div className="grid grid-cols-2 md:grid-cols-3 gap-3 sm:gap-5 lg:gap-6">
+            {filteredPhotos.map((photo, i, arr) => (
+              <div
+                key={photo.id}
+                className={
+                  arr.length % 2 === 1 && i === arr.length - 1
+                    ? "col-span-2 md:col-span-1"
+                    : ""
+                }
+              >
+                {renderPhotoCard(photo, i)}
               </div>
-
-              {/* Row 2: 4 Cards (2x2 on Mobile, 4 on Desktop) */}
-              <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-5 lg:gap-6">
-                {GALLERY_PHOTOS.slice(3, 7).map((photo, i) =>
-                  renderPhotoCard(photo, 3 + i)
-                )}
-              </div>
-
-              {/* Row 3: 4 Cards (2x2 on Mobile, 4 on Desktop) */}
-              <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-5 lg:gap-6">
-                {GALLERY_PHOTOS.slice(7, 11).map((photo, i) =>
-                  renderPhotoCard(photo, 7 + i)
-                )}
-              </div>
-
-              {/* Row 4: 4 Cards (2x2 on Mobile, 4 on Desktop) */}
-              <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-5 lg:gap-6">
-                {GALLERY_PHOTOS.slice(11, 15).map((photo, i) =>
-                  renderPhotoCard(photo, 11 + i)
-                )}
-              </div>
-            </div>
-          ) : (
-            // Dynamic Grid for Filtered Items (2-Cols on Mobile)
-            <div className="grid grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-3 sm:gap-5 lg:gap-6">
-              {filteredPhotos.map((photo, i) => renderPhotoCard(photo, i))}
-            </div>
-          )}
+            ))}
+          </div>
         </div>
       </section>
 

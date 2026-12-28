@@ -39,8 +39,8 @@ export default function TeamPreview() {
           align="center"
         />
 
-        {/* 4 Team Member Cards: 2-Columns on Mobile, 4 on Desktop */}
-        <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-6 lg:gap-8">
+        {/* Team Member Cards Grid: 2-Columns on Mobile, 3 on Tablet, 5 on Desktop */}
+        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-3 sm:gap-5 lg:gap-6">
           {TEAM_MEMBERS.map((member) => (
             <div
               key={member.id}

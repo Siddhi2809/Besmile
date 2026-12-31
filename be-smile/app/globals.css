@@ -135,6 +135,30 @@ h1, h2, h3, h4, h5, h6 {
   animation: spinSlow 28s linear infinite;
 }
 
+@keyframes scrollMarquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  animation: scrollMarquee 40s linear infinite;
+}
+
+.animate-marquee:hover,
+.animate-marquee:active {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee {
+    animation: none;
+  }
+}
+
 /* Glassmorphism & Soft Cards */
 .glass-card {
   background: rgba(255, 255, 255, 0.85);

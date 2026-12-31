@@ -440,37 +440,69 @@ export const GALLERY_ITEMS: GalleryItem[] = [
 
 export const TESTIMONIALS: TestimonialItem[] = [
   {
-    id: "testimonial-1",
-    name: "Pooja & Rajesh Sharma",
-    parentOf: "Parents of Aarav (Age 4)",
-    therapyType: "Speech & Occupational Therapy",
+    id: "review-reshma-kshirsagar",
+    name: "Reshma Kshirsagar",
+    source: "Google Review",
+    timeAgo: "a month ago",
+    reviewUrl:
+      "https://www.google.com/maps/contrib/108394444162858702637/reviews?hl=en-GB",
     quote:
-      "When Aarav was 3, he struggled with eye contact and could barely speak 5 words. The team at BE SMILE became family to us. Within 6 months, he was chatting, smiling, and making friends. Their warmth and patience made all the difference!",
+      "We had a great experience with Darshan Sir and Priti Mam. We had approached them for my child's hatred towards writing and her less attention span. They both work in a coordinated way to push your child just right to achieve their potential. They understand parent's concern and never dismiss any thought. They gave us a clear path to understand our child's view to the world without shaming, naming and pressuring.",
     rating: 5,
-    avatarInitials: "AS",
+    avatarInitials: "RK",
     avatarBg: "bg-teal-500",
   },
   {
-    id: "testimonial-2",
-    name: "Dr. Shalini Venkat",
-    parentOf: "Mother of Riya (Age 6)",
-    therapyType: "Sensory & Behavioural Therapy",
+    id: "review-manisha-dhumal",
+    name: "Manisha Dhumal",
+    source: "Google Review",
+    timeAgo: "6 months ago",
+    reviewUrl:
+      "https://www.google.com/maps/contrib/112241122163707390272/reviews?hl=en-GB",
     quote:
-      "As a pediatrician myself, I have very high standards for clinical care. BE SMILE exceeded every expectation. Their sensory gym is world-class, their therapists follow scientific protocols, and my daughter literally runs into the clinic smiling!",
+      "If you’re looking for child therapy, we’ve had a really good experience with Be Smile Child Development Center. Darshan Sir and Preeti Ma’am, very sincere towards their work and skilled in different therapy techniques. We’ve seen clear progress in my son. Happy to share more if you want details.",
     rating: 5,
-    avatarInitials: "RV",
+    avatarInitials: "MD",
     avatarBg: "bg-purple-500",
   },
   {
-    id: "testimonial-3",
-    name: "Manish & Neha Patel",
-    parentOf: "Parents of Kabir (Age 5)",
-    therapyType: "Early Intervention & Physiotherapy",
+    id: "review-ruchika-gat",
+    name: "Ruchika Gat",
+    source: "Google Review",
+    timeAgo: "4 months ago",
+    reviewUrl:
+      "https://www.google.com/maps/contrib/101286828226181809733/reviews?hl=en-GB",
     quote:
-      "Kabir had gross motor delays and low muscle tone. Thanks to BE SMILE's dedicated physiotherapist and early intervention specialists, he is now running, climbing stairs, and loving playground games with confidence. We are forever grateful!",
+      'We are grateful to the team of "Be Smile" for the child development process 👍. From starting they have been kind and patient to my son. They create a positive environment for the child by identifying what the child needs. Thank you Be Smile team.🙏',
     rating: 5,
-    avatarInitials: "KP",
+    avatarInitials: "RG",
     avatarBg: "bg-amber-500",
+  },
+  {
+    id: "review-shiba-kale",
+    name: "Shiba Kale",
+    source: "Google Review",
+    timeAgo: "4 months ago",
+    reviewUrl:
+      "https://www.google.com/maps/contrib/109369279855509889927/reviews?hl=en-GB",
+    quote:
+      "If you are looking for holistic development of your child then this is the one. They help the child with his/her behavioral issues, ADLs, sensory, oral motors, etc. This helps the child's overall development. The progress is visible.",
+    rating: 5,
+    avatarInitials: "SK",
+    avatarBg: "bg-emerald-500",
+  },
+  {
+    id: "review-inspiring-quotes",
+    name: "Inspiring quotes",
+    source: "Google Review",
+    timeAgo: "7 months ago",
+    reviewUrl:
+      "https://www.google.com/maps/contrib/110247446723910345207/reviews?hl=en-GB",
+    quote:
+      "We met with sir and Priti Mam at the trek arranged by them. Both are very wonderful, caring, experienced. They handle kids very nicely. Thank you for arranging such a nice activity.",
+    rating: 5,
+    avatarInitials: "IQ",
+    avatarBg: "bg-sky-500",
   },
 ];
 

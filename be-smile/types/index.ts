@@ -49,8 +49,11 @@ export interface GalleryItem {
 export interface TestimonialItem {
   id: string;
   name: string;
-  parentOf: string;
-  therapyType: string;
+  parentOf?: string;
+  therapyType?: string;
+  source?: string;
+  timeAgo?: string;
+  reviewUrl?: string;
   quote: string;
   rating: number;
   avatarInitials: string;
